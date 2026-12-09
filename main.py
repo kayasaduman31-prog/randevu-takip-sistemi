@@ -22,7 +22,7 @@ class Randevu:
         self.saat = saat
         self.durum = durum
 
-
+# Randevu temel sinifindan turetilen kalitim sinifi
 class SaglikRandevusu(Randevu):
     def __init__(
         self,
@@ -108,7 +108,7 @@ def randevu_ekle(randevular):
     if not musteri_adi:
         print("Uyarı: Müşteri adı boş bırakılamaz.")
         return
-
+# Tarih, saat ve ayni saat cakisma kontrolleri
     tarih = input("Tarih (GG.AA.YYYY, örn. 15.12.2026): ").strip()
     if not tarih_gecerli_mi(tarih):
         print("Uyarı: Geçersiz tarih formatı. Lütfen GG.AA.YYYY girin.")
@@ -224,7 +224,7 @@ def randevu_tamamla(randevular):
 
     print("Belirtilen ID ile randevu bulunamadı.")
 
-
+# NumPy ile ortalama ucret ve Pandas ile hizmet bazli gelir/kar ozeti
 def gelir_kar_hesapla(randevular):
     tamamlananlar = [r for r in randevular if r.get("durum") == "Tamamlandı"]
     if not tamamlananlar:
