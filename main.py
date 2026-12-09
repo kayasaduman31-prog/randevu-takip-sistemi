@@ -109,7 +109,6 @@ def randevu_ekle(randevular):
         print("Uyarı: Müşteri adı boş bırakılamaz.")
         return
 # Tarih, saat ve ayni saat cakisma kontrolleri
-    tarih = input("Tarih (GG.AA.YYYY, örn. 15.12.2026): ").strip()
     if not tarih_gecerli_mi(tarih):
         print("Uyarı: Geçersiz tarih formatı. Lütfen GG.AA.YYYY girin.")
         return
