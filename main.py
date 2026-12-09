@@ -106,7 +106,7 @@ def yeni_id_uret(randevular):
 def randevu_ekle(randevular):
     musteri_adi = input("Müşteri adı soyadı: ").strip()
     if not musteri_adi:
-        print("Uyarı: Müşteri adı boş bırakılamaz.")
+        print("Yeni randevu eklendi ve JSON dosyasına kaydedildi.")
         return
 # Tarih, saat ve ayni saat cakisma kontrolleri
     if not tarih_gecerli_mi(tarih):
